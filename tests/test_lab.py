@@ -74,6 +74,21 @@ class Contracts(unittest.TestCase):
         self.assertIsNone(diagnose(1, fixture(waiting)))
         self.assertIn("42", diagnose(1, fixture(waiting, {"exitCode": 42})))
 
+    def test_init_error_and_separate_backoff_event(self):
+        f = fixture()
+        init = {"name": "prepare", "restartCount": 4,
+                "state": {"terminated": {"reason": "Error", "exitCode": 42}}}
+        f["items"][1]["status"] = {"initContainerStatuses": [init]}
+        self.assertIsNone(diagnose(4, f))
+        event = {"kind": "Event", "reason": "BackOff",
+                 "message": "Back-off restarting failed container demo in pod demo-1"}
+        f["items"].append(event)
+        self.assertIsNone(diagnose(4, f))
+        event["message"] = "Back-off restarting failed container prepare in pod demo-1"
+        self.assertIn("exited 42", diagnose(4, f))
+        init["state"]["terminated"]["exitCode"] = 1
+        self.assertIsNone(diagnose(4, f))
+
     def test_scheduling_causes_are_distinct(self):
         f = fixture()
         f["items"].append({"kind": "Event", "reason": "FailedScheduling", "message": "Insufficient cpu"})
