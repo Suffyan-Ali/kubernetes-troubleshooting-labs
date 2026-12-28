@@ -1,0 +1,42 @@
+name: Incident lab
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: incidents-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - name: Check the Go workload and Python incident contracts
+        run: |
+          bash -n cluster.sh
+          test -z "$(gofmt -l *.go)"
+          go vet ./...
+          go test -race -v ./...
+          python3 -m unittest discover -v -s tests
+      - name: Download checksummed kind and kubectl
+        run: bash cluster.sh tools
+      - name: Build workload and initialize disposable cluster
+        run: bash cluster.sh up
+      - name: Reproduce and recover 24 incidents
+        run: python3 lab.py test --jobs 4
+      - name: Report actual before and after evidence
+        if: always()
+        run: python3 tests/summary.py >> "$GITHUB_STEP_SUMMARY"
+      - name: Remove disposable cluster
+        if: always()
+        run: bash cluster.sh down
