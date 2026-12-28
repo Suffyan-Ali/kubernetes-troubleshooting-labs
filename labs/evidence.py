@@ -58,9 +58,13 @@ def diagnose(i, snapshot, previous="", client_error=""):
     waiting = current.get("waiting", {})
     last = (container.get("lastState", {}).get("terminated") or current.get("terminated") or {})
     restarts = container.get("restartCount", 0)
-    if i in (1, 4):
-        if last.get("exitCode") == 42 and waiting.get("reason") == "CrashLoopBackOff":
-            return f"{key}: CrashLoopBackOff, exit 42"
+    if i == 1 and last.get("exitCode") == 42 and waiting.get("reason") == "CrashLoopBackOff":
+        return "CrashLoopBackOff, exit 42"
+    if i == 4 and container.get("name") == "prepare" and last.get("exitCode") == 42:
+        # An init failure can stay Terminated (Init:Error) while kubelet emits
+        # BackOff as a separate Event. Require this container's retry evidence.
+        if restarts > 0 and event(snapshot, "BackOff", r"failed container prepare\b"):
+            return "Init container prepare exited 42 and entered restart backoff"
     if i == 2 and waiting.get("reason") == "ImagePullBackOff":
         return "ImagePullBackOff for registry.invalid"
     if i == 3 and last.get("reason") == "OOMKilled":
