@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 682" width="1200" height="682" role="img"><title>How the lab proves a repair</title>
+<rect x="0" y="0" width="1200" height="682" rx="15" fill="#0a1729" stroke="none" stroke-width="1.7"/>
+<text x="42" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#4de4c3" font-weight="700" text-anchor="start" letter-spacing="2">03  /  KUBERNETES TROUBLESHOOTING</text>
+<text x="1158" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#b6c8dc" font-weight="700" text-anchor="end" letter-spacing="1">SUFFYAN ALI   /   01</text>
+<text x="40" y="107" font-family="DejaVu Sans, sans-serif" font-size="37" fill="#eff6ff" font-weight="700" text-anchor="start" letter-spacing="0">How the lab proves a repair</text>
+<text x="42" y="160" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#86beff" font-weight="700" text-anchor="start" letter-spacing="1">CONTROL PATH</text>
+<rect x="42" y="181" width="252" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="168.0" y="218" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">Incident runner</text>
+<text x="168.0" y="249" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Python + kubectl</text>
+<path d="M295 227 L329 227" stroke="#86beff" stroke-width="2.8" fill="none"/>
+<path d="M329 227 l-9 -6 v12 Z" fill="#86beff"/>
+<rect x="330" y="181" width="252" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="456.0" y="218" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">API server</text>
+<text x="456.0" y="249" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Namespaced objects</text>
+<path d="M583 227 L617 227" stroke="#86beff" stroke-width="2.8" fill="none"/>
+<path d="M617 227 l-9 -6 v12 Z" fill="#86beff"/>
+<rect x="618" y="181" width="252" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="744.0" y="218" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">Controllers</text>
+<text x="744.0" y="249" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">ReplicaSet + Pod</text>
+<path d="M871 227 L905 227" stroke="#86beff" stroke-width="2.8" fill="none"/>
+<path d="M905 227 l-9 -6 v12 Z" fill="#86beff"/>
+<rect x="906" y="181" width="252" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="1032.0" y="218" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">Node</text>
+<text x="1032.0" y="249" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">kubelet + containerd</text>
+<rect x="42" y="313" width="1116" height="193" rx="15" fill="#102237" stroke="#2a495f" stroke-width="1.7"/>
+<text x="68" y="351" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#4de4c3" font-weight="700" text-anchor="start" letter-spacing="1">EVIDENCE FROM THE TEST CLUSTER</text>
+<path d="M1032 274 L1032 312" stroke="#86beff" stroke-width="2.8" fill="none"/>
+<path d="M1032 312 l-6 -9 h12 Z" fill="#86beff"/>
+<rect x="68" y="378" width="323" height="92" rx="15" fill="#132941" stroke="#4de4c3" stroke-width="1.7"/>
+<text x="229.5" y="415" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#4de4c3" font-weight="700" text-anchor="middle" letter-spacing="0">01   Observe</text>
+<text x="229.5" y="446" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Match a specific fault</text>
+<path d="M393 424 L436 424" stroke="#4de4c3" stroke-width="2.8" fill="none"/>
+<path d="M436 424 l-9 -6 v12 Z" fill="#4de4c3"/>
+<rect x="438" y="378" width="323" height="92" rx="15" fill="#132941" stroke="#4de4c3" stroke-width="1.7"/>
+<text x="599.5" y="415" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#4de4c3" font-weight="700" text-anchor="middle" letter-spacing="0">02   Repair</text>
+<text x="599.5" y="446" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Apply the corrected spec</text>
+<path d="M763 424 L806 424" stroke="#4de4c3" stroke-width="2.8" fill="none"/>
+<path d="M806 424 l-9 -6 v12 Z" fill="#4de4c3"/>
+<rect x="808" y="378" width="323" height="92" rx="15" fill="#132941" stroke="#4de4c3" stroke-width="1.7"/>
+<text x="969.5" y="415" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#4de4c3" font-weight="700" text-anchor="middle" letter-spacing="0">03   Verify</text>
+<text x="969.5" y="446" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Check endpoints + HTTP</text>
+<path d="M969 507 L969 547" stroke="#4de4c3" stroke-width="2.8" fill="none"/>
+<path d="M969 547 l-6 -9 h12 Z" fill="#4de4c3"/>
+<rect x="42" y="548" width="1116" height="94" rx="15" fill="#17334a" stroke="none" stroke-width="1.7"/>
+<text x="68" y="585" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#eff6ff" font-weight="700" text-anchor="start" letter-spacing="0">Recovery evidence</text>
+<text x="68" y="617" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#b6c8dc" font-weight="400" text-anchor="start" letter-spacing="0">The HTTP response must name the same Pod as the ready EndpointSlice entry.</text>
+</svg>

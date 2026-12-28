@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 646" width="1200" height="646" role="img"><title>A ready Pod can still be unreachable</title>
+<rect x="0" y="0" width="1200" height="646" rx="15" fill="#0a1729" stroke="none" stroke-width="1.7"/>
+<text x="42" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#4de4c3" font-weight="700" text-anchor="start" letter-spacing="2">03  /  KUBERNETES TROUBLESHOOTING</text>
+<text x="1158" y="48" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#b6c8dc" font-weight="700" text-anchor="end" letter-spacing="1">SUFFYAN ALI   /   02</text>
+<text x="40" y="107" font-family="DejaVu Sans, sans-serif" font-size="37" fill="#eff6ff" font-weight="700" text-anchor="start" letter-spacing="0">A ready Pod can still be unreachable</text>
+<text x="42" y="155" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#86beff" font-weight="700" text-anchor="start" letter-spacing="1">CASE 22   /   SERVICE ROUTING</text>
+<rect x="42" y="183" width="284" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="184.0" y="220" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">Client Pod</text>
+<text x="184.0" y="251" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">GET /identity</text>
+<rect x="451" y="183" width="298" height="92" rx="15" fill="#132941" stroke="#86beff" stroke-width="1.7"/>
+<text x="600.0" y="220" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#86beff" font-weight="700" text-anchor="middle" letter-spacing="0">Service</text>
+<text x="600.0" y="251" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">demo on port 80</text>
+<rect x="874" y="183" width="284" height="92" rx="15" fill="#132941" stroke="#4de4c3" stroke-width="1.7"/>
+<text x="1016.0" y="220" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#4de4c3" font-weight="700" text-anchor="middle" letter-spacing="0">Backend Pod</text>
+<text x="1016.0" y="251" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#eff6ff" font-weight="400" text-anchor="middle" letter-spacing="0">Listening on 8080</text>
+<path d="M328 229 L449 229" stroke="#86beff" stroke-width="2.8" fill="none"/>
+<path d="M449 229 l-9 -6 v12 Z" fill="#86beff"/>
+<path d="M751 229 L872 229" stroke="#b6c8dc" stroke-width="2.8" fill="none"/>
+<path d="M872 229 l-9 -6 v12 Z" fill="#b6c8dc"/>
+<rect x="42" y="323" width="1116" height="96" rx="15" fill="#132941" stroke="none" stroke-width="1.7"/>
+<text x="70" y="379" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#ffa59b" font-weight="700" text-anchor="start" letter-spacing="1">BEFORE</text>
+<text x="207" y="379" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#eff6ff" font-weight="400" text-anchor="start" letter-spacing="0">Correct address</text>
+<path d="M415 371 L490 371" stroke="#ffa59b" stroke-width="2.8" fill="none"/>
+<path d="M490 371 l-9 -6 v12 Z" fill="#ffa59b"/>
+<text x="521" y="379" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#ffa59b" font-weight="700" text-anchor="start" letter-spacing="0">targetPort 9090</text>
+<path d="M744 371 L822 371" stroke="#ffa59b" stroke-width="2.8" fill="none"/>
+<path d="M822 371 l-9 -6 v12 Z" fill="#ffa59b"/>
+<text x="852" y="379" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#eff6ff" font-weight="700" text-anchor="start" letter-spacing="0">TCP request fails</text>
+<rect x="42" y="442" width="1116" height="96" rx="15" fill="#132941" stroke="none" stroke-width="1.7"/>
+<text x="70" y="498" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#4de4c3" font-weight="700" text-anchor="start" letter-spacing="1">AFTER</text>
+<text x="207" y="498" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#eff6ff" font-weight="400" text-anchor="start" letter-spacing="0">Same address</text>
+<path d="M415 490 L490 490" stroke="#4de4c3" stroke-width="2.8" fill="none"/>
+<path d="M490 490 l-9 -6 v12 Z" fill="#4de4c3"/>
+<text x="521" y="498" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#4de4c3" font-weight="700" text-anchor="start" letter-spacing="0">targetPort 8080</text>
+<path d="M744 490 L822 490" stroke="#4de4c3" stroke-width="2.8" fill="none"/>
+<path d="M822 490 l-9 -6 v12 Z" fill="#4de4c3"/>
+<text x="852" y="498" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#eff6ff" font-weight="700" text-anchor="start" letter-spacing="0">Returns Pod name</text>
+<text x="42" y="601" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#b6c8dc" font-weight="400" text-anchor="start" letter-spacing="0">Compare the EndpointSlice port with the application listener before changing the selector.</text>
+</svg>
