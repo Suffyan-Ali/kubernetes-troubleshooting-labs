@@ -1,0 +1,5 @@
+*
+!reports/
+reports/*
+!reports/probe
+!go.mod
